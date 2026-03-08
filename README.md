@@ -30,7 +30,7 @@ An AI-powered automation tool to scrape YouTube channel videos and analyze their
 Simply run the bash wrapper and provide the target YouTube handle:
 ```bash
 # Example:
-./youtube_analyze.sh @drumutozdemir
+./youtube_analyze.sh @targetChannelName
 ```
 
 ### What happens behind the scenes?
